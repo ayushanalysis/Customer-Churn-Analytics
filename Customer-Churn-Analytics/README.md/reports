@@ -1,0 +1,135 @@
+The objective of this project was to analyze customer data from a telecommunications company to identify the major factors contributing to customer churn. Exploratory Data Analysis (EDA) was performed using Python libraries such as Pandas and Matplotlib. Various customer attributes, including contract type, tenure, monthly charges, internet services, and customer support features, were analyzed to understand their relationship with customer churn.
+
+The analysis aims to help the company understand customer behavior and provide data-driven recommendations to improve customer retention.
+
+Key Findings
+1. Customers with Month-to-Month Contracts Have the Highest Churn Rate
+
+The analysis revealed that customers subscribed to month-to-month contracts are significantly more likely to leave the company compared to customers on one-year or two-year contracts. Customers with longer contracts showed much higher retention rates.
+
+Interpretation
+
+Month-to-month customers have greater flexibility to switch service providers since they are not bound by long-term commitments. This makes them more likely to churn whenever they find a better offer or become dissatisfied with the service.
+
+Business Recommendation
+Offer discounts for converting month-to-month customers to annual contracts.
+Introduce loyalty rewards for customers who continue their subscription beyond a certain period.
+Provide exclusive benefits for long-term contract customers.
+
+2. Customers with Shorter Tenure Are More Likely to Churn
+
+The tenure analysis showed that customers who have recently joined the company are much more likely to leave compared to customers who have been with the company for several years.
+
+Interpretation
+
+New customers may still be evaluating the company's services. If their expectations are not met during the initial months, they are more likely to cancel their subscription.
+
+Business Recommendation
+Improve the onboarding process for new customers.
+Conduct follow-up calls or emails during the first few months.
+Provide welcome offers and personalized customer support.
+
+3. Customers with Higher Monthly Charges Tend to Churn More
+
+The analysis indicates that customers paying higher monthly charges have a greater tendency to churn than customers with lower monthly charges.
+
+Interpretation
+
+Higher service costs may reduce customer satisfaction, especially if customers do not perceive enough value from the services they receive.
+
+Business Recommendation
+Review pricing strategies for premium plans.
+Offer discounts or bundled services to high-paying customers.
+Clearly communicate the value and benefits of premium plans.
+
+4. Customers Without Online Security Have a Higher Churn Rate
+
+Customers who do not subscribe to the Online Security service were found to leave the company more frequently.
+
+Interpretation
+
+Online Security may increase customer satisfaction by providing additional value and protection. Customers without this feature may not be fully utilizing the company's services.
+
+Business Recommendation
+Offer free trials of Online Security.
+Include Online Security in internet service bundles.
+Educate customers about the benefits of online protection.
+
+5. Customers Without Online Backup Have a Higher Churn Rate
+
+The analysis found that customers who do not use Online Backup services are more likely to churn.
+
+Interpretation
+
+Customers using Online Backup may rely more heavily on the company's services, making them less likely to switch providers.
+
+Business Recommendation
+Bundle Online Backup with internet plans.
+Offer promotional pricing for backup services.
+Increase awareness of the benefits of data backup.
+
+6. Customers Without Device Protection Have a Higher Churn Rate
+
+Customers who have not subscribed to Device Protection services exhibit higher churn rates.
+
+Interpretation
+
+Device Protection provides additional value to customers by reducing concerns about device repairs or replacements. Customers without this service may have weaker engagement with the company.
+
+Business Recommendation
+Promote Device Protection during customer onboarding.
+Offer discounted protection plans.
+Bundle Device Protection with premium subscriptions.
+
+7. Customers Without Tech Support Have a Higher Churn Rate
+
+The analysis shows that customers without Tech Support services leave the company more often than those who receive technical assistance.
+
+Interpretation
+
+Access to technical support helps customers resolve service-related issues quickly, leading to greater satisfaction and improved retention.
+
+Business Recommendation
+Offer affordable Tech Support packages.
+Provide free technical support during the first few months.
+Improve customer awareness of available support services.
+
+8. Senior Citizens Have a Relatively Higher Churn Rate
+
+Senior citizens were observed to have a higher churn rate than younger customers.
+
+Interpretation
+
+Senior customers may require additional assistance, simpler service plans, or more personalized customer service. If these needs are not met, they may be more likely to leave.
+
+Business Recommendation
+Develop senior-friendly service plans.
+Provide dedicated customer support for senior citizens.
+Simplify billing and communication processes.
+Overall Business Insights
+
+The analysis suggests that customer churn is strongly associated with contract type, customer tenure, pricing, and the availability of value-added services.
+
+Customers are more likely to remain with the company when they:
+
+Have long-term contracts.
+Stay with the company for a longer period.
+Subscribe to additional services such as Online Security, Online Backup, Device Protection, and Tech Support.
+Receive sufficient value for the price they pay.
+
+Conversely, customers who are new, pay higher monthly charges, or do not use additional services are at a greater risk of leaving.
+
+Recommendations
+
+Based on the analysis, the company should focus on the following strategies:
+
+Encourage customers to switch from month-to-month contracts to one-year or two-year plans through discounts and loyalty incentives.
+Strengthen customer engagement during the first few months after subscription.
+Review pricing for customers with high monthly charges and introduce attractive bundled offers.
+Promote value-added services such as Online Security, Online Backup, Device Protection, and Tech Support through promotional campaigns.
+Develop personalized retention programs for senior citizens and other high-risk customer groups.
+Conclusion
+
+This exploratory data analysis identified several important factors associated with customer churn. Contract type, tenure, monthly charges, and additional support services were found to have strong relationships with customer retention. Customers on month-to-month contracts, those with shorter tenure, customers paying higher monthly charges, and customers without value-added services showed a higher likelihood of churning.
+
+These findings provide actionable insights that can help the company improve customer satisfaction, increase retention, and reduce revenue loss due to customer churn. By implementing targeted retention strategies and enhancing the overall customer experience, the company can build stronger long-term relationships with its customers.
